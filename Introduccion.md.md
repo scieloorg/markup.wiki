@@ -1,0 +1,2 @@
+## Propósito
+El proyecto tiene como propósito **automatizar el marcado de documentos, de forma similar a como se realiza actualmente con Markup**, reduciendo el trabajo manual de normalización de citas y asegurando que los resultados se generen en **formatos estandarizados (HTML/XML)**.
