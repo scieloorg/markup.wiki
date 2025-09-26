@@ -1,4 +1,6 @@
 ## Índice
+- [Introducción](./Introduccion.md)
+  - Propósito
 - [Definición de Modelo IA](./Definicion-de-Modelo-IA.md)  
   - Objetivos  
   - Definición
