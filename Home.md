@@ -9,3 +9,5 @@
   - Agrega colección
 - [Descarga de revistas](./Descarga-de-Revistas.md)    
   - Llenado automático de revistas
+- [Iniciar Marcación](./Iiciar-Marcacion.md)    
+  - Subir documento (.docx)
